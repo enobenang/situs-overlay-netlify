@@ -1,0 +1,10 @@
+[build]
+  # BARIS INI PENTING: Beritahu Netlify di mana file statis berada
+  publish = "public"
+  functions = "netlify/functions"
+
+# Aturan ini tetap sama, untuk halaman dinamis Anda
+[[redirects]]
+  from = "/penawaran-spesial"
+  to = "/.netlify/functions/renderOfferPage"
+  status = 200
